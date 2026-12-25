@@ -17,7 +17,7 @@ website:
 
     left:   # You can comment out all navigation items here if you just like to keep the index page only
       - text: Research
-        href: publications.qmd                                  
+        href: research.qmd                                  
       - text: Teaching 
         href: teaching.qmd
       - text: Programming Packages 

@@ -46,7 +46,7 @@ css: custom.css
 with Zhankun Chen (CUHK) and Yiyi Zhao (CUHK)
 
 **Finer pricing grid, better market liquidity? Evidence from Chinese soybean oil futures markets** [*Draft coming soon*]\
-with Xiaoyi Fang (U Arkansas)
+with Xiaoyi Fang (NDSU)
 
 # Working Papers
 ^ denotes presentation by co-authors
@@ -54,26 +54,18 @@ with Xiaoyi Fang (U Arkansas)
 ## Energy trade
 **Richie R. Ma**, Kailing Li, [Berna Karali](https://sites.google.com/site/bkarali/home), and [Teresa Serra](https://ace.illinois.edu/directory/tserra). **Disruption and redistribution: Global oil trade amid the 2026 Strait of Hormuz crisis**
 
-::: {style="font-size: 0.9em;"}
- **Abstract**:
-The recent closure of the Strait of Hormuz has profoundly influenced global oil trade. Beyond the anticipated decline in oil trade, this paper examines the immediate disruption to oil exports at the port level and the redistribution of the global oil trade flows, highlighting spatial heterogeneity and dynamic adjustments across the Middle East and North Africa (MENA) and Asia, two major regions in international oil trade. Using proprietary, granular port-level trade and maritime transportation data, we apply an event-study framework to assess the direct impacts of the disruption and its spillover effects on other maritime chokepoints. Our results suggest that a 10-percentage-point increase in MENA ports' pre-disruption exposures to the Strait of Hormuz is associated with a statistically significant additional decline of 0.87--1.13 million barrels in weekly oil exports. We further document a redistribution of oil exports towards ports outside of the Persian Gulf, particularly those along the Red Sea and Mediterranean Sea. At the chokepoint level, we find ports historically higher reliant on the Suez Canal and the Strait of Gibraltar are associated with an increase in oil exports. Our findings indicate how maritime chokepoint disruptions propagate through global oil trade networks, with important implications for risk management.
-:::
-
 ## Commodity trading
 
-**Richie R. Ma**, [Brian G. Peterson](https://giesbusiness.illinois.edu/profile/brian-peterson), and [Teresa Serra](https://ace.illinois.edu/directory/tserra). **Who needs a faster exchange? Evidence from agricultural futures electronic trading** [Job market paper] *Under Review*
+**Richie R. Ma**, [Brian G. Peterson](https://giesbusiness.illinois.edu/profile/brian-peterson), and [Teresa Serra](https://ace.illinois.edu/directory/tserra). **Caught in the Queue: Exchange Processing Latency and Market Quality** [Job market paper] *Under Review*
 
 ::: {style="font-size: 0.9em;"}
- **Abstract**:
- Like high-frequency traders, exchanges have invested heavily in reducing order-processing latency. Yet little is known about whether lower exchange latency improves market quality or how its benefits and costs are distributed across market participants. Using raw message data from the Chicago Mercantile Exchange (CME), we examine the causal effects of exchange latency on market quality and trading outcomes for liquidity providers and liquidity takers. To address endogeneity, we exploit cross-commodity processing congestion within the exchange as an instrument, whereby message traffic from other agricultural commodities delays the processing of a given order but is otherwise unrelated to its market quality. We find that lower exchange latency primarily benefits liquidity providers by increasing market-making revenues while reducing adverse selection costs, whereas higher exchange latency lowers the immediate trading costs borne by liquidity takers. Because all agricultural futures markets currently share a common order processing system, our findings shed light on a congestion-based externality and suggest that exchanges should account for these trade-offs in market design.
-
 * [SSRN version](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7546760); [Slides](https://www.dropbox.com/scl/fi/1hy438wbszblrxg3rmhba/Caught_in_the_queue_slides.pdf?rlkey=bnv954ic9u5ulq52iocej3zra&dl=0)
-* **Presentations**: Inter-Finance PhD Seminar, UIUC ACE FACS, PhD-EVS Virtual Seminar
+* **Presentations**: Inter-Finance PhD Seminar, UIUC ACE FACS, PhD-EVS Virtual Seminar, 2027 AFA Annual Meeting Ph.D. Poster Session
 :::
 
 <center><hr style="width:100%"></center>
 
-**Richie R. Ma**, [Teresa Serra](https://ace.illinois.edu/directory/tserra), [Brian G. Peterson](https://giesbusiness.illinois.edu/profile/brian-peterson), and [Scott H. Irwin](https://scotthirwin.com/). **One contract, two deals: Electronic Trading Design of Exchange-Traded Calendar Spreads** *Under Review*
+**Richie R. Ma**, [Teresa Serra](https://ace.illinois.edu/directory/tserra), [Brian G. Peterson](https://giesbusiness.illinois.edu/profile/brian-peterson), and [Scott H. Irwin](https://scotthirwin.com/). **One contract, two deals: Electronic Trading Design of Exchange-Traded Calendar Spreads** *R&R Journal of Futures Markets*
 
 ::: {style="font-size: 0.9em;"}
 * [SSRN version](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7425358); [NCCC-134 version](https://farmdoc.illinois.edu/publications/one-contract-two-deals-electronic-trading-design-of-exchange-traded-calendar-spreads)
